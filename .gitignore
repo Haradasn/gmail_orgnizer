@@ -1,0 +1,10 @@
+token.json
+client_secret_*.json
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+emails.json
+classification.json
+rules_local.py
